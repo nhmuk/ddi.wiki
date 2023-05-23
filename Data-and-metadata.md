@@ -27,7 +27,7 @@ If you have a single ID and you want to get the metadata for that item in a diff
 {% set authorData = 'example-person' | item('content:people') %}
 ```
 
-You can also do this for lists of people, e.g. for the list of people in a `teams` or `projects` file:
+You can also do this for lists of IDs, e.g. for the list of people in a `teams` or `projects` file:
 ```njk
 {% set peopleData = people | item('content:people') %}
 ```

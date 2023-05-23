@@ -1,4 +1,4 @@
-**First, read about [content types](wiki/Content-types).**
+**First, read about [content types](../wiki/Content-types).**
 
 1. Copy the template file from `_content_templates` to the relevant `src` folder
 2. Rename the new file to something sensible (the filename is how it will be referenced from other files), with a `.md` extension

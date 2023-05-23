@@ -14,4 +14,4 @@ This is the wiki for the DDI Github Pages site.
 
 [Project structure](wiki/Project-structure)
 
-[Data and metadata]()
+[Data and metadata](wiki/Data-and-metadata)
